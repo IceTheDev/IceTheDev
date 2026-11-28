@@ -10,8 +10,7 @@ Leave this page now before it's too late.
 
 **skill level:** it works on my machine
 
-**bugs fixed:** some  
-**bugs created:** more
+**projects:** [vedClip • a lightweight clipping software](https://github.com/icethedev/vedclip-releases)
 
 **will it get finished:** [ ] finsihed [x] keeps changing things
 
